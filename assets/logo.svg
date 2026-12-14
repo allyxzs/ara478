@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <rect x="14" y="16" width="92" height="96" rx="6" fill="#fff8e7" stroke="#c9b47e" stroke-width="2"/>
+  <g fill="none" stroke="#7d6c46" stroke-width="3">
+    <ellipse cx="34" cy="14" rx="5" ry="9"/>
+    <ellipse cx="60" cy="14" rx="5" ry="9"/>
+    <ellipse cx="86" cy="14" rx="5" ry="9"/>
+  </g>
+  <text x="60" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#b3392e">dez</text>
+  <line x1="24" y1="52" x2="96" y2="52" stroke="#b3392e" stroke-width="1.6"/>
+  <g stroke="#fffdf4" stroke-width="1.6">
+    <circle cx="34" cy="66" r="7" fill="#2e7d4f"/>
+    <circle cx="52" cy="66" r="7" fill="#7a4fa3"/>
+    <circle cx="70" cy="66" r="7" fill="#2f6fb2"/>
+    <circle cx="88" cy="66" r="7" fill="#d9534f"/>
+    <circle cx="34" cy="84" r="7" fill="#e08a1e"/>
+    <circle cx="52" cy="84" r="7" fill="#2e7d4f"/>
+    <circle cx="70" cy="84" r="7" fill="#f1e5c4"/>
+    <circle cx="88" cy="84" r="7" fill="#7a4fa3"/>
+    <circle cx="34" cy="102" r="7" fill="#2f6fb2"/>
+    <circle cx="52" cy="102" r="7" fill="#d9534f"/>
+    <circle cx="70" cy="102" r="7" fill="#2e7d4f"/>
+  </g>
+  <circle cx="88" cy="102" r="9" fill="none" stroke="#b3392e" stroke-width="2"/>
+</svg>
